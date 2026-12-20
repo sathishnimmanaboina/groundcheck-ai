@@ -1,0 +1,39 @@
+
+[
+  {
+    "id": "my_supported",
+    "reference": "Members are permitted to reschedule appointments up to 24 hours before the scheduled time. Confirmation emails include a booking reference. Cancellation requests must be submitted through the customer portal.",
+    "answer": "Members can reschedule appointments up to 24 hours before the scheduled time. Confirmation emails include a booking reference. Cancellation requests must be submitted through the customer portal.",
+    "expected": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "required_facts": [
+      "Cancellation requests must be submitted through the customer portal."
+    ]
+  },
+  {
+    "id": "my_unsupported",
+    "reference": "Technical support is available through email. Support requests are reviewed during business hours. Customers can track their support tickets through the online dashboard.",
+    "answer": "Technical support is available through live chat. Customers receive complimentary onsite technical assistance. Premium customers receive automatic compensation for unresolved issues.",
+    "expected": [
+      "unsupported",
+      "unsupported",
+      "unsupported"
+    ]
+  },
+  {
+    "id": "my_mixed",
+    "reference": "Orders are dispatched within 2 business days. The replacement fee is $15. Damaged items must be reported within 48 hours of delivery.",
+    "answer": "Orders are dispatched within 2 business days. The replacement fee is $25. Customers receive free overnight replacement delivery.",
+    "expected": [
+      "supported",
+      "contradicted",
+      "unsupported"
+    ],
+    "required_facts": [
+      "Damaged items must be reported within 48 hours of delivery."
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "supported",
+    "reference": "Customers are allowed to return unopened products within 30 days. Refunds are processed in 5 business days.",
+    "answer": "Customers can return unopened products within 30 days. Refunds are processed in 5 business days.",
+    "expected": ["supported", "supported"],
+    "required_facts": ["Refunds are processed in 5 business days."]
+  },
+  {
+    "id": "unsupported",
+    "reference": "Customers can create a support ticket online. Support is available Monday to Friday.",
+    "answer": "Customers receive free replacement products. Weekend support is available by phone.",
+    "expected": ["unsupported", "unsupported"]
+  },
+  {
+    "id": "mixed",
+    "reference": "Customers can return unopened products within 30 days. The service fee is $10. Refunds are processed in 5 business days.",
+    "answer": "Customers can return unopened products within 30 days. The service fee is $20. Customers receive free replacement products.",
+    "expected": ["supported", "contradicted", "unsupported"],
+    "required_facts": ["Refunds are processed in 5 business days."]
+  },
+  {
+    "id": "negation",
+    "reference": "Customers cannot cancel confirmed orders.",
+    "answer": "Customers can cancel confirmed orders.",
+    "expected": ["contradicted"]
+  },
+  {
+    "id": "off_topic",
+    "reference": "Refunds are processed in 5 business days.",
+    "answer": "Saturn has rings.",
+    "expected": ["unsupported"]
+  }
+]
